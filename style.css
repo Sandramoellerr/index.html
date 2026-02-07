@@ -1,0 +1,199 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/************** font mindst 2***********/
+@font-face {
+  font-family: "lora";
+  src:
+    url("font/lora-variablefont_wght-webfont.woff2") format("woff2"),
+    url("font/lora-variablefont_wght-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+{font-stylr.onest-<uniquifier > 
+  font-family: "Onest", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+/************** farver 4-8 ***********/
+
+.color1 {
+  color: #ff6f91;
+}
+
+.color2 {
+  color: #ff9939;
+}
+
+.color3 {
+  color: rgb(239, 12, 167);
+}
+
+.color4 {
+  color:rgb(255, 255, 255);
+}
+
+.color5 {
+  color: burlywood;
+}
+
+.color6 { rgb(144, 100, 78);
+}
+
+.color7 {
+  color: rgb(236, 226, 182);
+}
+
+body {
+  background-color: rgb(236, 226, 182);
+}
+/***************** LINK *********/
+a {
+  color: rgb(239, 12, 167);
+  margin-left: 2rem;
+
+}
+
+
+
+
+/************ alle rammer skal være ens **************/
+
+img {
+  border: 6px solid burlywood;
+  padding: 20px;
+  width:595px; /* gør rammen mindre */
+  display: block;
+  margin-left: 2rem;
+
+}
+
+.mincomputer{
+  padding: 1px
+}
+
+/********* tæller for alle h1 overskrifter ********/
+
+h1 {
+  font-family: "Gravitas One", serif;
+  color: burlywood;
+  margin-block: 2rem 2rem;
+  margin-left: 2rem;
+}
+
+h1 {
+  text-shadow: 4px 4px 8px rgb(255, 255, 255);
+}
+
+/******** ALLE P ****************/
+
+p {
+  margin: 2rem;
+  font-family: "Onest", sans-serif;
+  text-wrap: pretty;
+  margin-top: 0;
+}
+
+/********* ALLE H2 **********/
+
+h2 {
+  font-family: "Playwrite NZ Basic", cursive;
+  font-size: 28px; /* størrelsen på teksten */
+  margin: 20px 0; /* luft over og under */
+  text-decoration: underline;
+  margin-left: 2rem;
+  text-decoration: underline;
+}
+h2 {
+  color: #ff6f91;
+}
+
+/********** alle h3 ***********/
+
+h3 {
+  color: rgb(144, 100, 78);
+  margin-left: 2rem;
+  margin-top: 2rem;
+}
+
+/**********FOOTER*************/
+
+footer {
+  background-color: burlywood;
+  color: white; /* tekstfarve */
+  padding: 20px;
+}
+/************** index/forside LYSERØD ***********/
+
+
+/************* liste af elektronik**********/
+
+.fed {
+  font-weight: bold;
+  color: rgb(144, 100, 78);
+  margin-left: 2rem;
+}
+.fedd {
+  font-weight: bold;
+  color: rgb(144, 100, 78);
+  margin-left: 2rem;
+}
+.feddd {
+  font-weight: bold;
+  color: rgb(144, 100, 78);
+  margin-left: 2rem;
+}
+.fedddd {
+  font-weight: bold;
+  color:rgb(144, 100, 78);
+  margin-left: 2rem;
+}
+
+/************** % i forsiden ***********/
+
+dd {
+  margin-left: 2rem;
+  text-decoration: underline;
+}
+
+/************** min computer ORANGE ***********/
+.overskrift2 {
+  color: #ff9939;
+}
+
+.specifikationer {
+  margin-left: 3rem;;
+}
+
+.orangeeee{
+  color: #ff9939;
+}
+
+/************** operative PINK ***********/
+
+/************** komponenter RØDT TEMA ***********/
+.orange{
+  color: #ff9939;
+}
+.orangee{
+  color: #ff9939;
+}
+.orangeee{
+  color: #ff9939;
+}
+.rød{
+  color: #ff9939;
+}
+/************** galleri gul ***********/
